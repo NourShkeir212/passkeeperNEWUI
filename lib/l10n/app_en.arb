@@ -1,0 +1,429 @@
+{
+    "@@locale": "en",
+    "appTitle": "PassKeeper",
+    "initialScreenLoading": "Loading...",
+    "lockScreenTitle": "is Locked",
+    "lockScreenSubtitle": "Authenticate to unlock your vault",
+    "unlockButton": "Unlock with Fingerprint",
+    "loginScreenWelcome": "Welcome Back",
+    "loginScreenUsernameHint": "Username",
+    "loginScreenPasswordHint": "Password",
+    "loginScreenLoginButton": "Login",
+    "loginScreenNoAccount": "Don't have an account?",
+    "loginScreenSignUpLink": "Sign Up",
+    "signUpScreenTitle": "Create Account",
+    "signUpScreenUsernameHint": "Username",
+    "signUpScreenPasswordHint": "Password",
+    "signUpScreenCreateButton": "Create Account",
+    "signUpScreenHaveAccount": "Already have an account?",
+    "signUpScreenLoginLink": "Login",
+    "signUpScreenPasswordRuleLength": "At least 8 characters",
+    "signUpScreenPasswordRuleLetters": "Contains letters (a-z, A-Z)",
+    "signUpScreenPasswordRuleNumbers": "Contains numbers (0-9)",
+    "signUpScreenPasswordRuleSpecial": "Contains a special character (e.g., !@#$)",
+    "homeScreenTitle": "My Accounts",
+    "homeScreenSearchHint": "Search...",
+    "homeScreenAllChipTitle": "All",
+    "homeScreenEmptyTitle": "Your Vault is Empty",
+    "homeScreenEmptySubtitle": "Tap the '+' button to add your first secure account.",
+    "homeScreenNoResults": "No accounts found for '{query}'",
+    "homeScreenAccountCount": "{count,plural, =0{No accounts} =1{1 account} other{{count} accounts}}",
+    "@homeScreenAccountCount": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "@homeScreenNoResults": {
+        "placeholders": {
+            "query": {
+                "type": "String"
+            }
+        }
+    },
+    "accountCardEdit": "Edit",
+    "accountCardDelete": "Delete",
+    "accountDetailsUsernameOrEmail": "Email / Username",
+    "accountDetailsPassword": "Password",
+    "accountDetailsRecoveryEmail": "Recovery Email",
+    "accountDetailsPhone": "Phone Numbers",
+    "accountDetailsCopied": "{title} copied to clipboard",
+    "@accountDetailsCopied": {
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "accountFormAddTitle": "Add New Account",
+    "accountFormEditTitle": "Edit Account",
+    "accountFormCategoryHint": "Category",
+    "accountFormCreateCategory": "Create New Category...",
+    "accountFormServiceNameHint": "Service Name",
+    "accountFormEnterServiceName": "Enter Service Name",
+    "accountFormUsernameHint": "Username or Email",
+    "accountFormPasswordHint": "Password",
+    "accountFormRecoveryHint": "Recovery Account (Optional)",
+    "accountFormPhoneHint": "Phone Number (Optional)",
+    "accountFormSaveButton": "Save",
+    "settingsScreenTitle": "Settings",
+    "settingsAppearance": "Appearance",
+    "settingsThemeSystem": "System Default",
+    "settingsThemeLight": "Light",
+    "settingsThemeDark": "Dark",
+    "settingsLanguage": "Language",
+    "settingsLangEnglish": "English",
+    "settingsLangArabic": "Arabic",
+    "settingsLangAuto": "Auto",
+    "settingsSecurity": "Security",
+    "settingsBiometricTitle": "Enable Biometric Lock",
+    "settingsBiometricSubtitle": "Use fingerprint/Face ID to unlock the app.",
+    "settingsChangePassword": "Change Password",
+    "settingsDataManagement": "Data Management",
+    "settingsImportTitle": "Import from Excel",
+    "settingsImportSubtitle": "Restore accounts from a backup file.",
+    "settingsExportTitle": "Export to Excel",
+    "settingsExportSubtitle": "Save a copy of your accounts to a file.",
+    "settingsDeleteAllData": "Delete All Data",
+    "settingsAccount": "Account",
+    "settingsLogout": "Logout",
+    "settingsAutoLockTitle": "Auto-Lock Timer",
+    "settingsAutoLockMinutes": "{count,plural, =1{1 Minute}other{{count} Minutes}}",
+    "@settingsAutoLockMinutes": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "settingsPasswordReminderTitle": "Reminder",
+    "settingsPasswordReminderSubtitle": "Ask for master password periodically.",
+    "settingsPasswordReminderNever": "Never",
+    "settingsPasswordReminderUnlocks": "{count} Unlocks",
+    "@settingsPasswordReminderUnlocks": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "changePasswordTitle": "Update your App password",
+    "changePasswordSubHeader": "Your new password must be secure and different from the old one.",
+    "changePasswordCurrent": "Current Password",
+    "errorChangePasswordCurrent": "Incorrect Current Password",
+    "changePasswordNew": "New Password",
+    "changePasswordConfirm": "Confirm New Password",
+    "changePasswordSaveButton": "Save Changes",
+    "manageCategoriesTitle": "Manage Categories",
+    "manageCategoriesEmptySubTitle": "Tap the '+' button to add your first category",
+    "manageCategoriesEmptyTitle": "No categories created yet.",
+    "manageCategoriesAddDialogTitle": "Add New Category",
+    "manageCategoriesEditDialogTitle": "Edit Category",
+    "manageCategoriesSelect": "Select",
+    "manageCategoriesSelectAll": "Select All",
+    "manageCategoriesSelected": "{count} Selected",
+    "@manageCategoriesSelected": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "dialogConfirmDeleteMulti": "Are you sure you want to delete {count} categories? All accounts within them will also be deleted.",
+    "@dialogConfirmDeleteMulti": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "manageCategoriesNameHint": "Category Name",
+    "dialogCancel": "Cancel",
+    "dialogCreate": "Create",
+    "dialogSave": "Save",
+    "dialogDelete": "Delete",
+    "dialogUnlock": "Unlock",
+    "dialogConfirmDeleteTitle": "Confirm Deletion",
+    "dialogConfirmDeleteAccount": "Are you sure you want to delete this account? This action cannot be undone.",
+    "dialogConfirmDeleteCategory": "Are you sure you want to delete this category? All accounts within it will also be deleted.",
+    "dialogConfirmDeleteAllDataTitle": "Are you sure?",
+    "dialogConfirmDeleteAllDataContent": "This will permanently delete all your accounts and categories. This action cannot be undone.",
+    "dialogDeleteForever": "Delete Forever",
+    "dialogUnlockVaultTitle": "Unlock Vault",
+    "dialogUnlockVaultSave": "Please enter your master password to save this account.",
+    "dialogUnlockVaultView": "Enter your master password to reveal your accounts for this session.",
+    "dialogUnlockToContinue": "Please enter your master password to continue.",
+    "feedbackAccountCreated": "Account created successfully! Please login.",
+    "feedbackAccountSaved": "Account saved",
+    "feedbackPasswordChanged": "Password changed successfully!",
+    "feedbackImportSuccess": "Import complete. Added: {successCount}, Skipped (duplicates): {skippedCount}, Failed: {failCount}.",
+    "@feedbackImportSuccess": {
+        "placeholders": {
+            "successCount": {
+                "type": "int"
+            },
+            "skippedCount": {
+                "type": "int"
+            },
+            "failCount": {
+                "type": "int"
+            }
+        }
+    },
+    "feedbackExporting": "Exporting...",
+    "feedbackImporting": "Importing...",
+    "validationEnterUsername": "Please enter a username / email",
+    "validationEnterPassword": "Please enter a password",
+    "validationPasswordEmpty": "Password cannot be empty",
+    "validationPasswordTooShort": "Password must be at least 8 characters",
+    "validationPasswordRules": "Must contain letters, numbers, and a special character",
+    "validationPasswordsNoMatch": "Passwords do not match",
+    "validationSelectService": "Please select a service",
+    "validationEnterServiceName": "Please enter a name",
+    "validationSelectCategory": "Please select a category",
+    "validationCategoryNameEmpty": "Name cannot be empty",
+    "errorIncorrectPassword": "Incorrect password",
+    "errorInvalidCredentials": "Invalid username or password.",
+    "errorUsernameExists": "Username already exists. Please choose another.",
+    "errorImportFailed": "Import failed: {error}",
+    "@errorImportFailed": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "errorExportFailed": "Export failed: {error}",
+    "@errorExportFailed": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "errorSheetNotFound": "Could not find a sheet named 'Accounts' in the Excel file.",
+    "errorUserNotLoggedIn": "User is not logged in.",
+    "errorGeneric": "Something went wrong.",
+    "categoryUncategorized": "Uncategorized",
+    "importNoFileSelected": "No file selected.",
+    "exportShareText": "My PassKeeper Account Backup",
+    "excelHeaderCategory": "Category",
+    "excelHeaderServiceName": "Service Name",
+    "excelHeaderUsername": "Username/Email",
+    "excelHeaderPassword": "Password",
+    "excelHeaderRecovery": "Recovery Account",
+    "excelHeaderPhone": "Phone Number",
+    "excelHeaderNotes": "Note",
+    "dialogUnlockToExportTitle": "Unlock to Export",
+    "dialogUnlockToExportContent": "Please enter your master password to export your accounts.",
+    "dialogUnlockToImportTitle": "Unlock to Import",
+    "dialogUnlockToImportContent": "Please enter your master password to import your accounts.",
+    "biometricPromptReason": "Please authenticate to access your vault",
+    "onboardingPage1Title": "Secure & Offline",
+    "onboardingPage1Body": "Your data is encrypted and stored only on your device. You are in complete control.",
+    "onboardingPage2Title": "Organize Everything",
+    "onboardingPage2Body": "Group your accounts into custom categories that you create and manage.",
+    "onboardingPage3Title": "Backup & Restore",
+    "onboardingPage3Body": "Easily export your vault to an Excel file and import it on any device. Your data goes where you go.",
+    "onboardingPage4Title": "Decoy Vault",
+    "onboardingPage4Body": "Create a second, fake vault with its own password. In an emergency, you can reveal the decoy vault while your real data stays completely hidden.",
+    "onboardingSkipButton": "Skip",
+    "onboardingDoneButton": "Done",
+    "aboutScreenTitle": "About PassKeeper",
+    "aboutTitle": "About & Contact us",
+    "aboutScreenVersion": "Version 1.0.0",
+    "aboutScreenDescription": "Take control of your digital identity. PassKeeper is a simple and secure password manager that works completely offline, providing a private vault on your device. Your data stays with you, and only you",
+    "aboutScreenContactTitle": "Contact & Connect",
+    "aboutScreenContactEmail": "Email",
+    "aboutScreenContactFacebook": "Facebook",
+    "aboutScreenContactWhatsApp": "WhatsApp",
+    "passwordGeneratorTitle": "Password Generator",
+    "passwordGeneratorLength": "Length:",
+    "passwordGeneratorUppercase": "Uppercase (A-Z)",
+    "passwordGeneratorNumbers": "Numbers (0-9)",
+    "passwordGeneratorSymbols": "Symbols (!@#$)",
+    "passwordGeneratorUseButton": "Use Password",
+    "passwordGeneratorWeak": "Weak",
+    "passwordGeneratorMedium": "Medium",
+    "passwordGeneratorStrong": "Strong",
+    "passwordGeneratorVeryStrong": "Very Strong",
+    "passwordGeneratorTooltip": "Generate Password",
+    "expandedTextShowLess": "Show Less",
+    "expandedTextShowMore": "Show More",
+    "dialogConfirmLogoutTitle": "Confirm Logout",
+    "dialogConfirmLogoutContent": "Are you sure you want to log out?",
+    "dialogLogoutButton": "Logout",
+    "deleteAccountScreenTitle": "Delete Account",
+    "deleteAccountWarningTitle": "Are you absolutely sure?",
+    "deleteAccountWarningBody": "This action is irreversible. All of your saved accounts, categories, and settings will be permanently deleted. We cannot recover this data for you.",
+    "deleteAccountConfirmationPrompt": "To confirm, please enter your master password.",
+    "mirrorAccountTitle": "Create Decoy Account",
+    "mirrorAccountSubtitle": "Set a Decoy Password",
+    "mirrorAccountDescription": "This is an optional, second password. If you are ever forced to open your vault, you can enter this password to show a fake set of accounts, keeping your real data safe.",
+    "mirrorAccountDecoyUsernameHint": "Decoy Username",
+    "mirrorAccountDecoyPasswordHint": "Decoy Password",
+    "mirrorAccountCompleteButton": "Complete Setup",
+    "mirrorAccountSkipButton": "Skip for now",
+    "mirrorAccountSuccess": "Decoy account created successfully!",
+    "decoyVaultTitle": "Decoy Vault",
+    "decoyVaultActive": "Decoy Account Active",
+    "decoyVaultReset": "Reset Decoy Vault",
+    "decoyVaultCreate": "Create a Decoy Vault",
+    "decoyVaultSubtitle": "Add an extra layer of security.",
+    "decoyResetConfirmTitle": "Reset Decoy Vault",
+    "decoyResetConfirmContent": "Are you sure you want to reset your decoy vault? All fake accounts will be permanently deleted.",
+    "decoyResetButton": "Reset",
+    "decoyAccountSocial": "Social",
+    "decoyAccountEmail": "Email",
+    "decoyAccountShopping": "Shopping",
+    "decoyAccountServices": "Service Accounts",
+    "decoyAccountWork": "Work",
+    "decoyAccountUserName": "Username",
+    "decoyCreateTitle": "Customize Your Decoy Vault",
+    "decoyCreateSubtitle": "Set a unique username and password, then choose how many fake accounts you want to generate.",
+    "decoyCreateGeneratedAccounts": "Generated Accounts",
+    "decoyCreateGmail": "Email Accounts",
+    "decoyCreateFacebook": "Facebook Accounts",
+    "decoyCreateInstagram": "Instagram Accounts",
+    "decoyCreateShopping": "Shopping Accounts",
+    "decoyCreateButton": "Create Decoy Vault",
+    "validationGmailRequired": "You must generate at least one email account for the decoy vault.",
+    "lockScreenOr": "OR",
+    "lockScreenPasswordUnlock": "Enter Master Password",
+    "lockScreenUnlockButton": "Unlock",
+    "dialogDisableBiometricsContent": "If you disable biometrics, the app will open directly to your real vault . You will lose the ability to open your decoy vault.",
+    "dialogDisableButton": "Disable",
+    "dialogDisableBiometricsTitle": "Disable Biometrics?",
+    "reorderToolTip": "Reorder Accounts",
+    "reorderScreenTitle": "Reorder",
+    "decoyCreatePasswordHint": "For your security, please choose a password that is different from your master password.",
+    "decoyPasswordMatchDialogTitle": "Password Match",
+    "decoyPasswordMatchDialogContent": "The decoy password cannot be the same as your real master password. Please choose a different one.",
+    "dialogOk": "OK",
+    "errorPasswordMatchesDecoy": "New password cannot be the same as your decoy password.",
+    "dialogConfirmExitTitle": "Exit App?",
+    "dialogConfirmExitContent": "Are you sure you want to close the app?",
+    "dialogExitButton": "Exit",
+    "accountFormSelectEmailTitle": "Select from",
+    "accountFormSelectCategoryTitle": "Select a category",
+    "customFieldsTitle": "Custom Fields",
+    "customFieldsLeft": "{count,plural, =0{No fields left} =1{1 field left} other{{count} fields left}}",
+    "@customFieldsLeft": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "customFieldsFieldName": "Field Name",
+    "customFieldsValue": "Value",
+    "customFieldsAddButton": "Add Custom Field",
+    "excelHeaderCustomFields": "Custom Fields (JSON)",
+    "secretVaultTitle": "Secret Vault",
+    "secretVaultPinScreenSetupTitle": "Create Secret PIN",
+    "secretVaultPinScreenEnterTitle": "Enter Secret PIN",
+    "secretVaultPinScreenSetPinHeader": "Set a PIN for your Secret Vault",
+    "secretVaultPinScreenUnlockHeader": "Unlock Your Secret Vault",
+    "secretVaultPinScreenInstruction": "Enter a 4-digit PIN.",
+    "secretVaultEmptyTitle": "Your Secret Vault is Empty",
+    "secretVaultEmptySubtitle": "Tap the '+' button to add your first secret note or key.",
+    "secretVaultAddItemTitle": "Add Secret Item",
+    "secretVaultEditItemTitle": "Edit Secret Item",
+    "secretVaultTitleHint": "Title",
+    "secretVaultContentHint": "Secret Content",
+    "secretVaultConfirmDelete": "Are you sure you want to delete this secret item?",
+    "feedbackSecretItemContentCopied": "Content copied to clipboard!",
+    "validationTitleEmpty": "Title cannot be empty",
+    "validationContentEmpty": "Content cannot be empty",
+    "errorIncorrectPin": "Incorrect PIN",
+    "dialogDeleteVaultTitle": "Delete Secret Vault?",
+    "dialogDeleteVaultContent": "Are you sure? All secret items will be permanently deleted. This action cannot be undone.",
+    "exportSuccess": "Export successful!",
+    "exportCancelled": "Export cancelled.",
+    "notes": "Notes",
+    "navVault": "Vault",
+    "navGenerator": "Generator",
+    "navSettings": "Settings",
+    "homeLockNow": "Lock now",
+    "homeAddAccount": "Add account",
+    "homeNoResultsSubtitle": "Try a different search term or clear the filters.",
+    "homeNoResultsTitle": "No matching accounts",
+    "insightsTitle": "Vault health",
+    "insightsScoreLabel": "Security score",
+    "insightsAccounts": "Accounts",
+    "insightsCategories": "Categories",
+    "insightsWeak": "Weak",
+    "insightsReused": "Reused",
+    "insightsLocked": "Unlock to analyze your passwords",
+    "insightsAllGood": "Every password looks strong and unique.",
+    "insightsNeedsAttention": "{count, plural, =1{1 password needs attention} other{{count} passwords need attention}}",
+    "@insightsNeedsAttention": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "filterWeakActive": "Showing weak passwords",
+    "filterReusedActive": "Showing reused passwords",
+    "actionClear": "Clear",
+    "actionTryAgain": "Try again",
+    "actionCopy": "Copy",
+    "actionClose": "Close",
+    "actionViewDetails": "View details",
+    "actionCopyUsername": "Copy username",
+    "actionCopyPassword": "Copy password",
+    "actionShowPassword": "Show password",
+    "actionHidePassword": "Hide password",
+    "feedbackCopied": "{label} copied",
+    "@feedbackCopied": {
+        "placeholders": {
+            "label": {
+                "type": "String"
+            }
+        }
+    },
+    "feedbackPasswordCopied": "Password copied. It will be cleared from the clipboard in 30 seconds.",
+    "feedbackAccountDeleted": "Account deleted",
+    "serviceOther": "Other…",
+    "sectionService": "Service",
+    "sectionCredentials": "Credentials",
+    "sectionRecovery": "Recovery & contact",
+    "sectionOptional": "Optional",
+    "accountFormSuggestUsername": "Suggest from saved accounts",
+    "generatorScreenSubtitle": "Create strong, unique passwords and copy them anywhere.",
+    "generatorRegenerate": "Regenerate",
+    "generatorOptions": "Options",
+    "generatorLowercaseNote": "Lowercase letters are always included.",
+    "passwordStrengthLabel": "Strength",
+    "biometricNotSetUpTitle": "Biometrics not set up",
+    "biometricNotSetUpContent": "To use this feature, first set up a fingerprint or Face ID in your phone's settings.",
+    "secretVaultUpdatePin": "Update PIN",
+    "secretVaultDeleteVault": "Delete vault",
+    "secretVaultItemsCount": "{count, plural, =0{No items} =1{1 item} other{{count} items}}",
+    "@secretVaultItemsCount": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "errorLoadUserData": "Could not load user data. Please try again.",
+    "settingsOrganization": "Organization",
+    "settingsDangerZone": "Danger zone",
+    "settingsSignedInAs": "Signed in as",
+    "settingsThemeTitle": "Theme",
+    "settingsManageCategoriesSubtitle": "Create, rename, reorder and delete categories",
+    "settingsChangePasswordSubtitle": "Re-encrypts your whole vault with a new key",
+    "settingsLogoutSubtitle": "You will need your username and master password to sign in again",
+    "settingsDeleteAllDataSubtitle": "Permanently erase your profile and vault",
+    "authTagline": "Your passwords. Encrypted. Offline.",
+    "signInSubtitle": "Sign in to unlock your encrypted vault.",
+    "signUpSubtitle": "Your master password encrypts everything. Make it strong — it can't be recovered.",
+    "lockScreenHeadline": "Vault locked",
+    "lockScreenHint": "Enter your master password to continue.",
+    "manageCategoriesHint": "Drag to reorder. Deleting a category also deletes its accounts.",
+    "reorderScreenHint": "Drag accounts to change the order they appear in.",
+    "decoyCounterHint": "Choose how many believable fake accounts to generate."
+}
